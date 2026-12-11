@@ -1,0 +1,29 @@
+smolvla_policy_client:
+  ros__parameters:
+    robot_namespace: smolvla_sim
+    # Required at launch time.  Use one concrete .../onnx directory.
+    models: ""
+    gello_root: /home/kaly-guo/CodeSpcae/gello_teleop
+    control_hz: 50.0
+    inference_hz: 2.0
+    execution_points: 25
+    fixed_diffusion_noise_seed: 0
+    runtime_provider: cuda
+    trt_fp16: false
+    trt_engine_cache_dir: ""
+    log_dir: autonomy_runs
+    max_runtime_s: 60.0
+    # TensorRT plan deserialization is pre-arm work and may take over one
+    # minute even after an engine cache has been generated.
+    worker_startup_timeout_s: 180.0
+    state_max_age_ms: 1000
+    state_max_skew_ms: 100
+    image_transport: jpeg
+    # Simulation launch uses 250 ms; keep this file's explicit baseline
+    # conservative for future physical ROS camera integration.
+    image_max_age_ms: 100
+    image_max_skew_ms: 50
+    # Direct ROS subscriptions remain the compatibility default.  The
+    # simulation-policy launch explicitly selects shared_memory.
+    observation_source: ros
+    shm_name: ""

@@ -1,0 +1,32 @@
+{
+  "task": "privileged_lift_hold",
+  "device": "cpu",
+  "n_envs": 1,
+  "total_timesteps": 2048,
+  "n_steps": 512,
+  "batch_size": 64,
+  "n_epochs": 5,
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "target_kl": 0.02,
+  "ent_coef": 0.0,
+  "seed": 42,
+  "max_episode_steps": 600,
+  "policy_kwargs": {
+    "net_arch": {
+      "pi": [
+        128,
+        128
+      ],
+      "vf": [
+        128,
+        128
+      ]
+    },
+    "log_std_init": -1.5
+  },
+  "residual_gain": 0.2,
+  "contact_guard": true
+}

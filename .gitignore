@@ -1,0 +1,36 @@
+# ROS 2 colcon build artifacts
+/build/
+/install/
+/log/
+
+# Virtual environments and local native MuJoCo source build
+/.venv*/
+/.runtime-src/
+
+# Large datasets, model weights, experiment logs, and runtime audit runs
+/datasets/
+/models/
+/experiments/
+/autonomy_runs/
+
+# Generated / temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+graphify-out/
+MUJOCO_LOG.TXT
+tetgen-tmpfile*
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model weights and binary caches if placed outside ignored roots
+*.onnx
+*.engine
+*.pt
+*.pth
+*.ckpt
+*.safetensors

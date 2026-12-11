@@ -1,0 +1,95 @@
+[
+  {
+    "name": "stable_baselines3",
+    "version": "2.7.0",
+    "sha256": "3de94fab840b3eb379a352c8d9b390998686d2fcb41de36298066935eef94bea",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "gymnasium",
+    "version": "1.2.0",
+    "sha256": "fc4a1e4121a9464c29b4d7dc6ade3fbeaa36dea448682f5f71a6d2c17489ea76",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "numpy",
+    "version": "2.2.6",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "cloudpickle",
+    "version": "3.1.2",
+    "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "Farama-Notifications",
+    "version": "0.0.6",
+    "sha256": "f84839188efa1ce5bb361c2a84881b2dc2c0d0d7fb661ff00421820170930935",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.11.2",
+    "error": "The read operation timed out"
+  },
+  {
+    "name": "pandas",
+    "version": "3.0.6",
+    "sha256": "0704044b676496b8350e023b09f174a26772456c974a2b11c36bebb558c9490d",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "contourpy",
+    "version": "1.4.0",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.65.0",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "error": "The read operation timed out"
+  },
+  {
+    "name": "packaging",
+    "version": "26.3",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0",
+    "sha256": "78cb2c6865a35ab8ff8b75fd122f6033b92a62c82801110e48ddd6c936a45d91",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+    "official_release_hash_match": true
+  },
+  {
+    "name": "python-dateutil",
+    "version": "2.9.0.post0",
+    "error": "The read operation timed out"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+    "official_release_hash_match": true
+  }
+]

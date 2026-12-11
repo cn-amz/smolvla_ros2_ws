@@ -1,0 +1,28 @@
+diff --git a/src/engine/engine_util_misc.c b/src/engine/engine_util_misc.c
+index f78a8d6..ddcfbb6 100644
+--- a/src/engine/engine_util_misc.c
++++ b/src/engine/engine_util_misc.c
+@@ -704,11 +704,18 @@ static void flexInterpRotation(int order, const mjtNum* xpos_c,
+     mat[8] = 1;
+   }
+ 
+-  // find rotation
+-  quat[0] = 1;
+-  quat[1] = 0;
+-  quat[2] = 0;
+-  quat[3] = 0;
++  // Seed from normalized gradient columns. Identity is a stationary point
++  // for an exact 180-degree rigid rotation, and the iterative extraction
++  // otherwise mistakes that rotation for elastic strain. Column scaling
++  // removes cell aspect ratio from this initial guess; mat2Rot still refines
++  // against the original gradient for deformed cells.
++  mjtNum seed[9];
++  for (int col = 0; col < 3; col++) {
++    mjtNum axis[3] = {mat[col], mat[3 + col], mat[6 + col]};
++    mju_normalize3(axis);
++    for (int row = 0; row < 3; row++) seed[3*row + col] = axis[row];
++  }
++  mju_mat2Quat(quat, seed);
+   mju_mat2Rot(quat, mat);
+   mju_negQuat(quat, quat);
+ }

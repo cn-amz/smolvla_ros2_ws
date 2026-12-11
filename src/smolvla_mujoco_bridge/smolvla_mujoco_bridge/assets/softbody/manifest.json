@@ -1,0 +1,60 @@
+{
+  "banana": {
+    "source": "smolvla_ros2_ws/src/smolvla_mujoco_bridge/smolvla_mujoco_bridge/assets/ycb_banana/textured.obj",
+    "source_sha256": "bbd9845e9ea66da14e398a7baeb6a5ec3126935e0afbb4a431437d5d8a820d41",
+    "nodes": 213,
+    "tetrahedra": 737,
+    "boundary_faces": 360,
+    "pins": 0,
+    "minimum_quality_6V_over_max_edge_cubed": 0.00224397666307546,
+    "bounds_m": [
+      [
+        -0.09913696242145474,
+        -0.03677628741708437,
+        -0.008913128861425116
+      ],
+      [
+        0.09865300247645134,
+        0.036868752343905485,
+        0.028015076147907797
+      ]
+    ],
+    "note": "distance measured only on boundary nodes, not a Hausdorff bound",
+    "boundary_node_to_scan_max_m": 0.002018665959987426,
+    "asset_sha256": "4fd94895b10376d26ff4c240be9a444382f4ac68bdf953f15345008133ea5e71"
+  },
+  "pad": {
+    "source": "gello_teleop/models/ag95_vendor/visual/finger_pad.stl",
+    "source_sha256": "44e4a98065782da69980cd30ef630d47ef4fc6364d5f026b7b5c02d8e4479825",
+    "nodes": 52,
+    "tetrahedra": 126,
+    "boundary_faces": 100,
+    "pins": 7,
+    "minimum_quality_6V_over_max_edge_cubed": 0.00021419027895028402,
+    "bounds_m": [
+      [
+        -0.006999999999999995,
+        -0.010499998092651367,
+        -0.008799997863769532
+      ],
+      [
+        0.005713808412787322,
+        0.010888840358258623,
+        0.02567017727097351
+      ]
+    ],
+    "note": "distance measured only on boundary nodes, not a Hausdorff bound",
+    "boundary_node_to_scan_max_m": 0.0007988606956622028,
+    "asset_sha256": "7a3b4c7b40776711a846874773cdb52c892e301b79b37e97fa018389b7e223bf"
+  },
+  "generator": {
+    "tetgen_options": "pYq2",
+    "packages": {
+      "numpy": "2.5.3",
+      "trimesh": "5.1.0",
+      "meshpy": "2026.1.1",
+      "fast-simplification": "0.2.0"
+    }
+  },
+  "license": "Banana: YCB CC BY 4.0; see ../ycb_banana/ATTRIBUTION.md. Pad: derived from existing AG95 vendor visual asset; retain its upstream licensing."
+}

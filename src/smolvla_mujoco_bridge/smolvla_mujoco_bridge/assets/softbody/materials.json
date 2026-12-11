@@ -1,0 +1,6 @@
+{
+  "status": "uncalibrated experimental material values",
+  "timestep_s": 0.001,
+  "banana": {"young": 50000.0, "poisson": 0.35, "damping": 0.001, "mass": 0.12, "friction": 0.8},
+  "pad": {"young": 300000.0, "poisson": 0.4, "damping": 0.001, "mass": 0.008, "friction": 0.8}
+}

@@ -1,0 +1,15 @@
+smolvla_mujoco_bridge:
+  ros__parameters:
+    robot_namespace: smolvla_sim
+    gello_root: /home/kaly-guo/CodeSpcae/gello_teleop
+    scene_path: /home/kaly-guo/CodeSpcae/gello_teleop/scenes/scene_desktop_fruit_pick_place.xml
+    external_camera_calibration: /home/kaly-guo/CodeSpcae/gello_teleop/calibration/external_20260729/calibration_result.json
+    viewer: true
+    seed: -1
+    domain_randomization: false
+    action_watchdog_ms: 200
+    timing_log_period_s: 0.0
+    image_transport: jpeg
+    jpeg_quality: 95
+    banana_model: ycb_soft
+    pad_sliding_friction: 0.8
